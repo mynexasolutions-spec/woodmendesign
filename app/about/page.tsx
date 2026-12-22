@@ -198,7 +198,7 @@ export default function AboutPage() {
               <ArrowRight className="w-4 h-4" />
             </Link>
             <a
-              href="https://wa.me/919720975271?text=Hello%20Woodmen,%20I%20would%20like%20to%20know%20more%20about%20your%20craft."
+              href="https://wa.me/918445433852?text=Hello%20Woodmen,%20I%20would%20like%20to%20know%20more%20about%20your%20craft."
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/25 backdrop-blur-md text-white font-bold text-sm transition-all active:scale-95"
@@ -507,15 +507,15 @@ export default function AboutPage() {
 
             <div className="relative pt-3 flex flex-col sm:flex-row items-center justify-center gap-4">
               <a
-                href="tel:9720975271"
+                href="tel:8445433852"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-gradient-to-r from-[#E5A855] via-[#DF9D44] to-[#CC882E] text-[#180E09] font-bold text-sm shadow-xl hover:scale-105 active:scale-95 transition-all"
               >
                 <Phone className="w-4 h-4 fill-current" />
-                <span>Call Craftsman: 9720975271</span>
+                <span>Call Craftsman: 8445433852</span>
               </a>
 
               <a
-                href="https://wa.me/919720975271?text=Hello%20Woodmen,%20I%20have%20an%20inquiry%20about%20your%20handcrafted%20wooden%20pieces."
+                href="https://wa.me/918445433852?text=Hello%20Woodmen,%20I%20have%20an%20inquiry%20about%20your%20handcrafted%20wooden%20pieces."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-sm shadow-xl hover:scale-105 active:scale-95 transition-all"

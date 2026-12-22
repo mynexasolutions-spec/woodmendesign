@@ -124,7 +124,7 @@ export default function Footer({ onSelectCategory }: FooterProps) {
               <SocialButton href="https://facebook.com" label="Facebook">
                 <Facebook className="w-4 h-4" />
               </SocialButton>
-              <SocialButton href="https://wa.me/919720975271" label="WhatsApp">
+              <SocialButton href="https://wa.me/918445433852" label="WhatsApp">
                 <WhatsAppIcon className="w-4 h-4" />
               </SocialButton>
             </div>
@@ -169,8 +169,8 @@ export default function Footer({ onSelectCategory }: FooterProps) {
             <FooterHeading>Get in Touch</FooterHeading>
             <ul className="space-y-3.5">
               <ContactRow icon={<Phone className="w-4 h-4" />}>
-                <a href="tel:9720975271" className="hover:text-amber-300 transition-colors font-medium">
-                  +91 9720975271
+                <a href="tel:8445433852" className="hover:text-amber-300 transition-colors font-medium">
+                  +91 8445433852
                 </a>
                 <span className="block text-xs text-[#8E796A]">Mon–Sat, 9am – 9pm</span>
               </ContactRow>
@@ -187,7 +187,7 @@ export default function Footer({ onSelectCategory }: FooterProps) {
             </ul>
 
             <a
-              href="https://wa.me/919720975271?text=Hi%20Woodmen,%20I%20need%20help%20with%20my%20order."
+              href="https://wa.me/918445433852?text=Hi%20Woodmen,%20I%20need%20help%20with%20my%20order."
               target="_blank"
               rel="noopener noreferrer"
               className="mt-5 inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#25D366] hover:bg-[#20BD5A] text-white text-sm font-bold shadow-lg shadow-black/30 transition-colors"

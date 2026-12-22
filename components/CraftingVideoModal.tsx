@@ -110,13 +110,13 @@ export default function CraftingVideoModal({
             </div>
 
             <a
-              href="https://wa.me/919720975271"
+              href="https://wa.me/918445433852"
               target="_blank"
               rel="noopener noreferrer"
               className="px-5 py-2.5 rounded-full bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold text-xs flex items-center gap-2 shadow-lg transition-colors"
             >
               <WhatsAppIcon className="w-4 h-4" />
-              <span>Talk to Workshop: 9720975271</span>
+              <span>Talk to Workshop: 8445433852</span>
             </a>
           </div>
         </div>

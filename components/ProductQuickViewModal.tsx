@@ -231,13 +231,13 @@ export default function ProductQuickViewModal({
               {/* Direct artisan inquiry */}
               <div className="text-center">
                 <a
-                  href={`https://wa.me/919720975271?text=Hi%20Woodmen,%20I%20am%20interested%20in%20${encodeURIComponent(product.name)}`}
+                  href={`https://wa.me/918445433852?text=Hi%20Woodmen,%20I%20am%20interested%20in%20${encodeURIComponent(product.name)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-xs text-amber-800 hover:text-amber-950 font-semibold"
                 >
                   <WhatsAppIcon className="w-4 h-4 text-[#25D366]" />
-                  <span>Have questions? Ask our Master Woodworker on WhatsApp (9720975271)</span>
+                  <span>Have questions? Ask our Master Woodworker on WhatsApp (8445433852)</span>
                 </a>
               </div>
             </div>

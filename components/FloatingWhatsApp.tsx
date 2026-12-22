@@ -50,7 +50,7 @@ export default function FloatingWhatsApp() {
 
           <div className="space-y-2 pt-1">
             <a
-              href="https://wa.me/919720975271?text=Hi%20Woodmen%20Design%20Corporation,%20I%20would%20like%20to%20inquire%20about%20your%20handcrafted%20wooden%20products."
+              href="https://wa.me/918445433852?text=Hi%20Woodmen%20Design%20Corporation,%20I%20would%20like%20to%20inquire%20about%20your%20handcrafted%20wooden%20products."
               target="_blank"
               rel="noopener noreferrer"
               className="w-full py-2.5 px-3 rounded-xl bg-[#25D366] hover:bg-[#20ba59] text-white font-bold text-sm flex items-center justify-center gap-2 shadow-md transition-colors"
@@ -60,11 +60,11 @@ export default function FloatingWhatsApp() {
             </a>
 
             <a
-              href="tel:9720975271"
+              href="tel:8445433852"
               className="w-full py-2.5 px-3 rounded-xl bg-[#362115] hover:bg-[#4D301E] text-amber-300 font-bold text-xs flex items-center justify-center gap-2 border border-[#523522] transition-colors"
             >
               <Phone className="w-3.5 h-3.5 text-amber-400" />
-              <span>Call: 9720975271</span>
+              <span>Call: 8445433852</span>
             </a>
           </div>
         </div>
@@ -88,7 +88,7 @@ export default function FloatingWhatsApp() {
         <button
           onClick={() => setIsOpen(!isOpen)}
           className="w-13 h-13 sm:w-14 sm:h-14 w-[52px] h-[52px] sm:w-[56px] sm:h-[56px] rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white shadow-2xl hover:shadow-[#25D366]/50 hover:scale-110 active:scale-95 transition-all flex items-center justify-center border border-white/30"
-          aria-label="Direct WhatsApp Support: 9720975271"
+          aria-label="Direct WhatsApp Support: 8445433852"
         >
           <WhatsAppIcon className="w-7 h-7 text-white" />
         </button>

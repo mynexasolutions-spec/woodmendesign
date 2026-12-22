@@ -214,7 +214,7 @@ export default function ContactPage() {
                     <input
                       type="tel"
                       required
-                      placeholder="e.g. 9720975271"
+                      placeholder="e.g. 8445433852"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       className="w-full px-4 py-3 rounded-xl bg-[#FAF6F0] border border-[#DFD1C2] text-sm text-[#2A180E] placeholder:text-stone-400 focus:outline-none focus:border-amber-700"
@@ -442,7 +442,7 @@ export default function ContactPage() {
                   <span>Open in Google Maps</span>
                 </a>
                 <a
-                  href="https://wa.me/919720975271?text=Hello%20Woodmen,%20I%20would%20like%20to%20schedule%20a%20workshop%20visit."
+                  href="https://wa.me/918445433852?text=Hello%20Woodmen,%20I%20would%20like%20to%20schedule%20a%20workshop%20visit."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-white hover:bg-stone-50 border border-[#DFD1C2] text-[#2A180E] text-sm font-bold transition-all shadow-sm active:scale-95"
@@ -501,8 +501,8 @@ export default function ContactPage() {
 
               <div className="p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-between text-xs sm:text-sm text-stone-300">
                 <span className="text-xs sm:text-sm">Direct Hotline Assistance:</span>
-                <a href="tel:9720975271" className="font-mono font-bold text-amber-300 hover:text-white transition-colors text-sm sm:text-base">
-                  +91 9720975271
+                <a href="tel:8445433852" className="font-mono font-bold text-amber-300 hover:text-white transition-colors text-sm sm:text-base">
+                  +91 8445433852
                 </a>
               </div>
             </div>
@@ -570,13 +570,13 @@ export default function ContactPage() {
             </p>
           </div>
           <a
-            href="https://wa.me/919720975271?text=Hello%20Woodmen,%20I%20have%20an%20inquiry%20regarding%20handcrafted%20wooden%20pieces."
+            href="https://wa.me/918445433852?text=Hello%20Woodmen,%20I%20have%20an%20inquiry%20regarding%20handcrafted%20wooden%20pieces."
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2.5 px-7 py-4 rounded-full bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-sm sm:text-base shadow-xl hover:shadow-2xl transition-all active:scale-95 shrink-0"
           >
             <WhatsAppIcon className="w-5 h-5" />
-            <span>Chat on WhatsApp (+91 9720975271)</span>
+            <span>Chat on WhatsApp (+91 8445433852)</span>
           </a>
         </div>
       </section>

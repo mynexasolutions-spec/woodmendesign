@@ -2,7 +2,7 @@
 // The site has no backend, so every order / inquiry / tracking request is
 // handed over to the Woodmen WhatsApp desk as a pre-filled message.
 
-export const WHATSAPP_NUMBER = '919720975271';
+export const WHATSAPP_NUMBER = '918445433852';
 
 /** Strip control characters, collapse whitespace and cap length. */
 export function clean(value: string, max = 200): string {
