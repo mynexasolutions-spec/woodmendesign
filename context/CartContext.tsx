@@ -40,7 +40,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   // Load cart from localStorage on mount
   useEffect(() => {
     try {
-      const saved = localStorage.getItem('woodmen_cart');
+      const saved = localStorage.getItem('aranya_cart') || localStorage.getItem('woodmen_cart');
       if (saved) {
         setCart(JSON.parse(saved));
       }
@@ -52,7 +52,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   // Save cart to localStorage on change
   useEffect(() => {
     try {
-      localStorage.setItem('woodmen_cart', JSON.stringify(cart));
+      localStorage.setItem('aranya_cart', JSON.stringify(cart));
     } catch {
       // ignore
     }
@@ -96,7 +96,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
 
   const applyCoupon = (code: string) => {
     const clean = code.trim().toUpperCase();
-    if (clean === 'WOODMEN10' || clean === 'NATURE10') {
+    if (clean === 'ARANYA10' || clean === 'WOODMEN10' || clean === 'NATURE10') {
       setCouponCode(clean);
       setDiscountPercent(10);
       return { success: true, message: 'Coupon applied! 10% discount added.' };
@@ -106,7 +106,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
       setDiscountPercent(15);
       return { success: true, message: 'Welcome! 15% discount applied.' };
     }
-    return { success: false, message: 'Invalid coupon code. Try WOODMEN10' };
+    return { success: false, message: 'Invalid coupon code. Try ARANYA10' };
   };
 
   const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);

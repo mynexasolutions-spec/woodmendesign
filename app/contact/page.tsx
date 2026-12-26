@@ -74,7 +74,7 @@ export default function ContactPage() {
 
   const [formError, setFormError] = useState('');
 
-  // No backend: the inquiry is sent to the Woodmen WhatsApp desk as a pre-filled message.
+  // No backend: the inquiry is sent to the Aranya Woodcraft WhatsApp desk as a pre-filled message.
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setFormError('');
@@ -85,7 +85,7 @@ export default function ContactPage() {
     }
 
     const message = [
-      '*New Inquiry - Woodmen Design Corporation*',
+      '*New Inquiry - Aranya Woodcraft Studio*',
       '',
       `Name: ${clean(formData.name, 80)}`,
       `Phone: ${clean(formData.phone, 20)}`,
@@ -119,7 +119,7 @@ export default function ContactPage() {
 
           <div className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-amber-400 font-bold">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>CONNECT WITH WOODMEN</span>
+            <span>CONNECT WITH ARANYA</span>
             <Sparkles className="w-3.5 h-3.5" />
           </div>
 
@@ -142,7 +142,7 @@ export default function ContactPage() {
             <div className="relative w-full flex-1 min-h-[480px] sm:min-h-[560px] rounded-3xl overflow-hidden border border-[#DFD1C2] shadow-sm group">
               <Image
                 src="/images/contact-artisan-studio.jpg"
-                alt="Woodmen Design Corporation Artisan Woodcraft Workshop & Design Studio"
+                alt="Aranya Woodcraft Studio Artisan Woodcraft Workshop & Design Studio"
                 fill
                 priority
                 sizes="(max-width: 1024px) 100vw, 42vw"
@@ -151,7 +151,7 @@ export default function ContactPage() {
               <div className="absolute inset-0 bg-gradient-to-t from-[#160E08]/85 via-transparent to-transparent pointer-events-none" />
               <div className="absolute bottom-6 left-6 right-6 text-white space-y-1.5 pointer-events-none">
                 <span className="text-xs uppercase tracking-widest text-[#E5A855] font-bold block">
-                  WOODMEN DESIGN STUDIO &bull; AMROHA
+                  ARANYA WOODCRAFT STUDIO &bull; AMROHA
                 </span>
                 <h3 className="font-serif-display text-xl sm:text-2xl font-bold text-[#FAF3EB]">
                   Handcrafted from Solid Logs
@@ -404,7 +404,7 @@ export default function ContactPage() {
                     <MapPin className="w-5 h-5 text-amber-800 shrink-0 mt-0.5" />
                     <div>
                       <strong className="text-stone-900 block text-sm">Artisan Workshop Address:</strong>
-                      <span className="text-xs sm:text-sm text-stone-600">Woodmen Design Corporation, Woodcraft Cluster, Amroha, Uttar Pradesh 244221, India</span>
+                      <span className="text-xs sm:text-sm text-stone-600">Aranya Woodcraft Studio, Woodcraft Cluster, Amroha, Uttar Pradesh 244221, India</span>
                     </div>
                   </div>
                   <div className="flex items-start gap-3">
@@ -420,7 +420,7 @@ export default function ContactPage() {
               {/* Google Map (no API key needed for the basic embed) */}
               <div className="rounded-2xl overflow-hidden border border-[#DFD1C2] shadow-sm bg-stone-100">
                 <iframe
-                  title="Woodmen Design Corporation location - Amroha, Uttar Pradesh"
+                  title="Aranya Woodcraft Studio location - Amroha, Uttar Pradesh"
                   src="https://www.google.com/maps?q=Amroha,+Uttar+Pradesh,+India&z=13&output=embed"
                   width="100%"
                   height="260"
@@ -442,7 +442,7 @@ export default function ContactPage() {
                   <span>Open in Google Maps</span>
                 </a>
                 <a
-                  href="https://wa.me/918445433852?text=Hello%20Woodmen,%20I%20would%20like%20to%20schedule%20a%20workshop%20visit."
+                  href="https://wa.me/918445433852?text=Hello%20Aranya%20Woodcraft,%20I%20would%20like%20to%20schedule%20a%20workshop%20visit."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-white hover:bg-stone-50 border border-[#DFD1C2] text-[#2A180E] text-sm font-bold transition-all shadow-sm active:scale-95"
@@ -570,7 +570,7 @@ export default function ContactPage() {
             </p>
           </div>
           <a
-            href="https://wa.me/918445433852?text=Hello%20Woodmen,%20I%20have%20an%20inquiry%20regarding%20handcrafted%20wooden%20pieces."
+            href="https://wa.me/918445433852?text=Hello%20Aranya%20Woodcraft,%20I%20have%20an%20inquiry%20regarding%20handcrafted%20wooden%20pieces."
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2.5 px-7 py-4 rounded-full bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-sm sm:text-base shadow-xl hover:shadow-2xl transition-all active:scale-95 shrink-0"

@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
+import BrandLogo from '@/components/BrandLogo';
 import { createPortal } from 'react-dom';
 import {
   X,
@@ -138,16 +138,8 @@ export default function MobileSidebar({
       >
         {/* Header */}
         <div className="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-4">
-          <Link href="/" onClick={onClose} className="rounded-xl bg-[#FFFDF9] px-2 py-1 ring-1 ring-[#E8DCCE] shadow-md">
-            <div className="relative h-9 w-32">
-              <Image
-                src="/images/logo.webp"
-                alt="Woodmen Design Corporation"
-                fill
-                sizes="128px"
-                className="object-contain object-left"
-              />
-            </div>
+          <Link href="/" onClick={onClose} className="inline-flex items-center py-0.5">
+            <BrandLogo size="sm" variant="light" />
           </Link>
           <button
             type="button"
@@ -257,7 +249,7 @@ export default function MobileSidebar({
         {/* Footer CTA */}
         <div className="space-y-3 border-t border-white/10 bg-black/20 px-5 pt-4 pb-[max(1.25rem,env(safe-area-inset-bottom))]">
           <a
-            href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hi Woodmen, I would like to inquire about your handcrafted wooden pieces.')}`}
+            href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hi Aranya Woodcraft, I would like to inquire about your handcrafted wooden pieces.')}`}
             target="_blank"
             rel="noopener noreferrer"
             onClick={onClose}

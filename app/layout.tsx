@@ -7,12 +7,12 @@ import { FAVICON_DATA_URI } from '@/data/favicon-base64';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://woodmendesign.vercel.app'),
-  title: 'Woodmen Design Corporation | Handcrafted Solid Wood Kitchenware & Tableware',
+  title: 'Aranya Woodcraft Studio | Handcrafted Solid Wood Kitchenware & Tableware',
   description:
     'Authentic Indian Sheesham & Acacia wooden utensils, roti casseroles, masala boxes, serving bowls & trays. Handcrafted in Amroha with direct artisan pricing.',
   keywords: [
-    'woodmen design',
-    'woodmen design corporation',
+    'aranya woodcraft',
+    'aranya woodcraft studio',
     'wooden utensils',
     'sheesham wood bowls',
     'wooden roti casserole',
@@ -23,32 +23,32 @@ export const metadata: Metadata = {
     'solid wood tableware',
     'amroha woodcraft',
   ],
-  authors: [{ name: 'Woodmen Design Corporation', url: 'https://woodmendesign.vercel.app' }],
-  creator: 'Woodmen Design Corporation',
-  publisher: 'Woodmen Design Corporation',
+  authors: [{ name: 'Aranya Woodcraft Studio', url: 'https://woodmendesign.vercel.app' }],
+  creator: 'Aranya Woodcraft Studio',
+  publisher: 'Aranya Woodcraft Studio',
   icons: {
     icon: [
       { url: FAVICON_DATA_URI, type: 'image/png' },
-      { url: '/icon.png?v=7', sizes: '192x192', type: 'image/png' },
-      { url: '/favicon.ico?v=7', sizes: 'any' },
+      { url: '/icon.png?v=8', sizes: '192x192', type: 'image/png' },
+      { url: '/favicon.ico?v=8', sizes: 'any' },
     ],
     shortcut: FAVICON_DATA_URI,
     apple: [
-      { url: '/apple-touch-icon.png?v=7', sizes: '180x180', type: 'image/png' },
+      { url: '/apple-touch-icon.png?v=8', sizes: '180x180', type: 'image/png' },
     ],
   },
   openGraph: {
-    title: 'Woodmen Design Corporation | Handcrafted Solid Wood Tableware',
+    title: 'Aranya Woodcraft Studio | Handcrafted Solid Wood Tableware',
     description:
       'Authentic Indian Sheesham & Acacia wooden utensils, roti casseroles, masala boxes, serving bowls & trays. Handcrafted in Amroha with direct artisan pricing.',
     url: 'https://woodmendesign.vercel.app',
-    siteName: 'Woodmen Design Corporation',
+    siteName: 'Aranya Woodcraft Studio',
     images: [
       {
         url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Woodmen Design Corporation - Handcrafted Wooden Tableware',
+        alt: 'Aranya Woodcraft Studio - Handcrafted Wooden Tableware',
       },
     ],
     locale: 'en_IN',
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Woodmen Design Corporation | Handcrafted Solid Wood Tableware',
+    title: 'Aranya Woodcraft Studio | Handcrafted Solid Wood Tableware',
     description:
       'Authentic Indian Sheesham & Acacia wooden utensils, roti casseroles, masala boxes, serving bowls & trays. Handcrafted in Amroha with direct artisan pricing.',
     images: ['/og-image.jpg'],
@@ -76,9 +76,9 @@ export default function RootLayout({
       <head>
         <link rel="icon" type="image/png" sizes="32x32" href={FAVICON_DATA_URI} />
         <link rel="shortcut icon" href={FAVICON_DATA_URI} />
-        <link rel="icon" href="/favicon.ico?v=7" sizes="any" />
-        <link rel="icon" type="image/png" sizes="192x192" href="/icon.png?v=7" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7" />
+        <link rel="icon" href="/favicon.ico?v=8" sizes="any" />
+        <link rel="icon" type="image/png" sizes="192x192" href="/icon.png?v=8" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=8" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link

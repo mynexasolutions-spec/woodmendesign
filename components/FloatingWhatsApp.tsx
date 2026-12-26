@@ -28,7 +28,7 @@ export default function FloatingWhatsApp() {
             <div className="flex items-center gap-2">
               <div className="w-2.5 h-2.5 rounded-full bg-[#25D366] animate-pulse" />
               <span className="text-xs font-bold text-amber-300">
-                Woodmen WhatsApp Desk
+                Aranya WhatsApp Desk
               </span>
             </div>
             <button
@@ -50,7 +50,7 @@ export default function FloatingWhatsApp() {
 
           <div className="space-y-2 pt-1">
             <a
-              href="https://wa.me/918445433852?text=Hi%20Woodmen%20Design%20Corporation,%20I%20would%20like%20to%20inquire%20about%20your%20handcrafted%20wooden%20products."
+              href="https://wa.me/918445433852?text=Hi%20Aranya%20Woodcraft,%20I%20would%20like%20to%20inquire%20about%20your%20handcrafted%20wooden%20products."
               target="_blank"
               rel="noopener noreferrer"
               className="w-full py-2.5 px-3 rounded-xl bg-[#25D366] hover:bg-[#20ba59] text-white font-bold text-sm flex items-center justify-center gap-2 shadow-md transition-colors"

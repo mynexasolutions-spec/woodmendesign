@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
+import BrandLogo from '@/components/BrandLogo';
 import WhatsAppIcon from '@/components/WhatsAppIcon';
 import {
   Instagram,
@@ -99,17 +99,7 @@ export default function Footer({ onSelectCategory }: FooterProps) {
           {/* Brand */}
           <div className="col-span-2 lg:col-span-4 space-y-5">
             <Link href="/" className="inline-block group">
-              <div className="inline-flex items-center rounded-xl px-3 py-1.5 transition-transform group-hover:scale-[1.02] bg-[#FFFDF9] ring-1 ring-[#E8DCCE] shadow-md">
-                <div className="relative h-14 sm:h-16 w-48 sm:w-56">
-                  <Image
-                    src="/images/logo.webp"
-                    alt="Woodmen Design Corporation"
-                    fill
-                    className="object-contain object-left"
-                    sizes="(max-width: 640px) 192px, 224px"
-                  />
-                </div>
-              </div>
+              <BrandLogo size="lg" variant="light" />
             </Link>
 
             <p className="text-sm text-[#BFAEA0] leading-relaxed max-w-sm font-light">
@@ -175,8 +165,8 @@ export default function Footer({ onSelectCategory }: FooterProps) {
                 <span className="block text-xs text-[#8E796A]">Mon–Sat, 9am – 9pm</span>
               </ContactRow>
               <ContactRow icon={<Mail className="w-4 h-4" />}>
-                <a href="mailto:support@woodmendesign.in" className="hover:text-amber-300 transition-colors break-all">
-                  support@woodmendesign.in
+                <a href="mailto:support@aranyawoodcraft.in" className="hover:text-amber-300 transition-colors break-all">
+                  support@aranyawoodcraft.in
                 </a>
               </ContactRow>
               <ContactRow icon={<MapPin className="w-4 h-4" />}>
@@ -187,7 +177,7 @@ export default function Footer({ onSelectCategory }: FooterProps) {
             </ul>
 
             <a
-              href="https://wa.me/918445433852?text=Hi%20Woodmen,%20I%20need%20help%20with%20my%20order."
+              href="https://wa.me/918445433852?text=Hi%20Aranya%20Woodcraft,%20I%20need%20help%20with%20my%20order."
               target="_blank"
               rel="noopener noreferrer"
               className="mt-5 inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#25D366] hover:bg-[#20BD5A] text-white text-sm font-bold shadow-lg shadow-black/30 transition-colors"
@@ -210,7 +200,7 @@ export default function Footer({ onSelectCategory }: FooterProps) {
 
         {/* Bottom bar */}
         <div className="pt-6 border-t border-[#2C1A10] flex flex-col-reverse sm:flex-row items-center justify-between gap-4 text-xs text-[#8E796A]">
-          <p className="text-center sm:text-left">© 2026 Woodmen Design Corporation. All Rights Reserved.</p>
+          <p className="text-center sm:text-left">© 2026 Aranya Woodcraft Studio. All Rights Reserved.</p>
 
           <div className="flex items-center gap-4">
             <p className="flex items-center gap-1.5 text-stone-300">

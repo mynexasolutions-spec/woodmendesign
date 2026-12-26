@@ -110,7 +110,7 @@ const VALUES = [
   {
     icon: Leaf,
     title: 'Zero Microplastics',
-    desc: 'Every year, millions of plastic chopping boards and melamine plates shed toxic microplastic particles into hot food. Woodmen solid hardwood is 100% organic, biodegradable, and safe for your family.',
+    desc: 'Every year, millions of plastic chopping boards and melamine plates shed toxic microplastic particles into hot food. Aranya solid hardwood is 100% organic, biodegradable, and safe for your family.',
   },
   {
     icon: Heart,
@@ -185,7 +185,7 @@ export default function AboutPage() {
           </h1>
 
           <p className="mt-5 text-sm sm:text-lg text-[#F3E9DE] leading-relaxed max-w-2xl mx-auto drop-shadow-md">
-            From the historic timber lanes of Amroha to dinner tables across India, Woodmen Design Corporation
+            From the historic timber lanes of Amroha to dinner tables across India, Aranya Woodcraft Studio
             transforms seasoned natural hardwood into heirloom culinary artifacts built to last generations.
           </p>
 
@@ -198,7 +198,7 @@ export default function AboutPage() {
               <ArrowRight className="w-4 h-4" />
             </Link>
             <a
-              href="https://wa.me/918445433852?text=Hello%20Woodmen,%20I%20would%20like%20to%20know%20more%20about%20your%20craft."
+              href="https://wa.me/918445433852?text=Hello%20Aranya%20Woodcraft,%20I%20would%20like%20to%20know%20more%20about%20your%20craft."
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white/10 hover:bg-white/20 border border-white/25 backdrop-blur-md text-white font-bold text-sm transition-all active:scale-95"
@@ -276,7 +276,7 @@ export default function AboutPage() {
               </p>
 
               <p className="text-sm sm:text-base text-[#5C4535] leading-relaxed font-light">
-                <strong className="font-semibold text-[#2A180E]">Woodmen Design Corporation</strong> was founded to
+                <strong className="font-semibold text-[#2A180E]">Aranya Woodcraft Studio</strong> was founded to
                 bridge this timeless craftsmanship with clean, ergonomic kitchen design. We eliminated mass-market
                 particle boards and toxic varnishes, returning to the authentic integrity of solid timber: seasoned
                 natural Sheesham, durable Acacia, and sustainable Teak.
@@ -321,7 +321,7 @@ export default function AboutPage() {
               From Raw Timber to Your Dining Table
             </h2>
             <p className="mt-4 text-sm sm:text-base text-[#6B5547] font-light leading-relaxed">
-              Every Woodmen piece passes through four meticulous stages of patient seasoning, woodturning, and
+              Every Aranya piece passes through four meticulous stages of patient seasoning, woodturning, and
               organic curing before entering your home.
             </p>
           </div>
@@ -515,7 +515,7 @@ export default function AboutPage() {
               </a>
 
               <a
-                href="https://wa.me/918445433852?text=Hello%20Woodmen,%20I%20have%20an%20inquiry%20about%20your%20handcrafted%20wooden%20pieces."
+                href="https://wa.me/918445433852?text=Hello%20Aranya%20Woodcraft,%20I%20have%20an%20inquiry%20about%20your%20handcrafted%20wooden%20pieces."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-sm shadow-xl hover:scale-105 active:scale-95 transition-all"

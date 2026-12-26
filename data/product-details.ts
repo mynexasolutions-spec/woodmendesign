@@ -21,11 +21,11 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
       "RUSTIC CHARM: The natural wood grain pattern with visible knots and colour variations adds authentic rustic character and warmth to any kitchen or dining setting",
       "Product color may slightly vary due to photographic lighting sources or your monitor settings . Please read size, material, color and all features carefully before ordering."
     ],
-    "description": "Bring elegance and functionality to your dining experience with the WOODMEN Mango Wood Serving Tray, designed with premium craftsmanship and natural wood beauty. Made from solid mango wood, this tray showcases a unique natural grain pattern that gives every piece a distinctive appearance. The sturdy construction ensures durability for everyday serving while maintaining a sophisticated and rustic charm. With a spacious size of 20 x 16 inches and 0.5 inch thickness, the tray provides ample space for serving tea, snacks, breakfast, fruits, desserts, or beverages. It is perfect for hosting guests, serving meals, or enhancing your dining presentation. The natural wooden finish complements both modern and traditional kitchen interiors, making it suitable for homes, restaurants, cafés, and special gatherings. Whether used for serving food, organizing kitchen items, or displaying decorative pieces, the WOODMEN Mango Wood Serving Tray combines practicality with timeless design.",
+    "description": "Bring elegance and functionality to your dining experience with the Aranya Mango Wood Serving Tray, designed with premium craftsmanship and natural wood beauty. Made from solid mango wood, this tray showcases a unique natural grain pattern that gives every piece a distinctive appearance. The sturdy construction ensures durability for everyday serving while maintaining a sophisticated and rustic charm. With a spacious size of 20 x 16 inches and 0.5 inch thickness, the tray provides ample space for serving tea, snacks, breakfast, fruits, desserts, or beverages. It is perfect for hosting guests, serving meals, or enhancing your dining presentation. The natural wooden finish complements both modern and traditional kitchen interiors, making it suitable for homes, restaurants, cafés, and special gatherings. Whether used for serving food, organizing kitchen items, or displaying decorative pieces, the Aranya Mango Wood Serving Tray combines practicality with timeless design.",
     "specs": [
       [
         "Brand",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Colour",
@@ -116,12 +116,12 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
   "prod-22": {
     "about": [
       "Premium Natural Mango Wood Crafted from high-quality natural mango wood, this bowl features beautiful natural grain patterns and a smooth handcrafted finish that adds warmth and elegance to your kitchen and dining table.",
-      "Durable & Long-Lasting Unlike ordinary wooden bowls, the WOODMEN mango wood bowl is strong, sturdy, and resistant to cracking, ensuring long-term durability for everyday use.",
+      "Durable & Long-Lasting Unlike ordinary wooden bowls, the Aranya mango wood bowl is strong, sturdy, and resistant to cracking, ensuring long-term durability for everyday use.",
       "Food-Safe & Eco-Friendly Made from natural, sustainably sourced mango wood, this bowl has a food-safe finish and contains no harmful chemicals, making it safe for serving fruits, snacks, dry fruits, or salads.",
       "Perfect Compact Size Designed with a 4 x 4 x 1.5 inch size, this small wooden bowl is perfect for serving nuts, berries, dry fruits, snacks, dips, desserts, or small portions.",
       "Multi-Purpose Serving Bowl Ideal for dry fruits, snacks, fruits, salads, candies, or decorative table serving. It also works beautifully for home décor, kitchen styling, and gift purposes."
     ],
-    "description": "Bring natural elegance to your dining experience with the WOODMEN Natural Mango Wood Bowl . Expertly handcrafted from premium mango wood, this bowl showcases a rich natural grain and smooth polished finish that enhances the beauty of any kitchen or dining setup. The compact 4 x 4 x 1.5 inch design makes it perfect for serving dry fruits, nuts, berries, snacks, or small salads. Its durable mango wood construction ensures long-lasting use while maintaining a lightweight and easy-to-handle structure. Unlike plastic or chemically treated bowls, this bowl is made from natural eco-friendly mango wood with a food-safe finish , making it a healthier and more sustainable choice for your home. Whether you use it for serving snacks during gatherings, displaying fruits, or adding a rustic touch to your kitchen décor, the WOODMEN wooden bowl combines functionality with natural beauty . Because each bowl is handcrafted from real wood, slight variations in color, grain, or texture may occur, making every piece unique.",
+    "description": "Bring natural elegance to your dining experience with the Aranya Natural Mango Wood Bowl . Expertly handcrafted from premium mango wood, this bowl showcases a rich natural grain and smooth polished finish that enhances the beauty of any kitchen or dining setup. The compact 4 x 4 x 1.5 inch design makes it perfect for serving dry fruits, nuts, berries, snacks, or small salads. Its durable mango wood construction ensures long-lasting use while maintaining a lightweight and easy-to-handle structure. Unlike plastic or chemically treated bowls, this bowl is made from natural eco-friendly mango wood with a food-safe finish , making it a healthier and more sustainable choice for your home. Whether you use it for serving snacks during gatherings, displaying fruits, or adding a rustic touch to your kitchen décor, the Aranya wooden bowl combines functionality with natural beauty . Because each bowl is handcrafted from real wood, slight variations in color, grain, or texture may occur, making every piece unique.",
     "specs": [
       [
         "Bowl Material",
@@ -133,7 +133,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
       ],
       [
         "Brand",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Colour",
@@ -233,7 +233,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
     "specs": [
       [
         "Brand",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Colour",
@@ -325,7 +325,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
       ],
       [
         "Brand Name",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Country of Publication",
@@ -373,7 +373,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
       ],
       [
         "Brand",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Unit Count",
@@ -393,7 +393,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
       ],
       [
         "Brand Name",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Country of Publication",
@@ -441,7 +441,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
       ],
       [
         "Brand",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Unit Count",
@@ -461,7 +461,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
       ],
       [
         "Brand Name",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Country of Publication",
@@ -509,7 +509,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
       ],
       [
         "Brand",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Unit Count",
@@ -529,7 +529,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
       ],
       [
         "Brand Name",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Country of Publication",
@@ -561,7 +561,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
     "specs": [
       [
         "Brand",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Colour",
@@ -601,7 +601,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
       ],
       [
         "Brand Name",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Recommended Uses For Product",
@@ -673,7 +673,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
     "specs": [
       [
         "Brand",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Colour",
@@ -773,7 +773,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
     "specs": [
       [
         "Brand",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Colour",
@@ -873,7 +873,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
     "specs": [
       [
         "Brand",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Colour",
@@ -969,7 +969,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
     "specs": [
       [
         "Brand",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Colour",
@@ -1073,7 +1073,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
       ],
       [
         "Brand",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Colour",
@@ -1205,7 +1205,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
       ],
       [
         "Brand",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Product Dimensions",
@@ -1305,7 +1305,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
       ],
       [
         "Brand",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Product Dimensions",
@@ -1405,7 +1405,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
       ],
       [
         "Brand",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Product Dimensions",
@@ -1505,7 +1505,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
       ],
       [
         "Brand",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Product Dimensions",
@@ -1597,7 +1597,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
       "INCLUDES STORAGE HOLDER: Comes with a matching wooden holder that keeps all utensils neatly stored on your countertop, providing easy access whilst cooking and maintaining an organised kitchen space",
       "DURABLE AND HEAT-RESISTANT: Wooden construction provides excellent heat resistance, allowing safe use with hot cookware whilst the sturdy design ensures long-lasting durability for everyday cooking tasks"
     ],
-    "description": "This comprehensive wooden kitchen utensil set from WOODMEN DESIGN brings natural elegance and functionality to your cooking space. The 10-piece collection includes a thoughtfully curated selection of essential cooking tools – spoons, spatulas, and slotted spoons – each crafted from natural wood with beautiful grain patterns that make every piece unique. The set comes complete with a matching wooden holder that keeps your utensils organised and within easy reach whilst adding a warm, rustic charm to your kitchen counter. These wooden cooking utensils are gentle on your cookware, preventing scratches on non-stick surfaces whilst being sturdy enough for everyday cooking tasks. The natural wood construction provides comfortable grip and stays cool to the touch during cooking. Each utensil features a smooth finish and ergonomic design, making them practical for stirring, flipping, serving, and straining. Whether you're sautéing vegetables, serving pasta, or mixing sauces, this versatile set has the right tool for the job. The natural aesthetic complements any kitchen décor, from traditional to contemporary. Hand washing is recommended to maintain the beauty and longevity of these wooden utensils.",
+    "description": "This comprehensive wooden kitchen utensil set from Aranya Woodcraft brings natural elegance and functionality to your cooking space. The 10-piece collection includes a thoughtfully curated selection of essential cooking tools – spoons, spatulas, and slotted spoons – each crafted from natural wood with beautiful grain patterns that make every piece unique. The set comes complete with a matching wooden holder that keeps your utensils organised and within easy reach whilst adding a warm, rustic charm to your kitchen counter. These wooden cooking utensils are gentle on your cookware, preventing scratches on non-stick surfaces whilst being sturdy enough for everyday cooking tasks. The natural wood construction provides comfortable grip and stays cool to the touch during cooking. Each utensil features a smooth finish and ergonomic design, making them practical for stirring, flipping, serving, and straining. Whether you're sautéing vegetables, serving pasta, or mixing sauces, this versatile set has the right tool for the job. The natural aesthetic complements any kitchen décor, from traditional to contemporary. Hand washing is recommended to maintain the beauty and longevity of these wooden utensils.",
     "specs": [
       [
         "Material",
@@ -1609,7 +1609,7 @@ export const PRODUCT_DETAILS: Record<string, ProductDetails> = {
       ],
       [
         "Brand",
-        "WOODMEN DESIGN"
+        "ARANYA WOODCRAFT"
       ],
       [
         "Size",

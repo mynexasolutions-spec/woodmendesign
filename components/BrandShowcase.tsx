@@ -43,7 +43,7 @@ export default function BrandShowcase() {
               {/* Refined Brand Kicker */}
               <div className="inline-flex items-center gap-3">
                 <span className="text-xs sm:text-sm uppercase tracking-[0.24em] text-[#E5A855] font-semibold">
-                  WOODMEN DESIGN CORPORATION
+                  ARANYA WOODCRAFT STUDIO
                 </span>
                 <span className="w-10 sm:w-14 h-[1px] bg-[#E5A855]/70" />
               </div>
@@ -80,7 +80,7 @@ export default function BrandShowcase() {
               >
                 <Image
                   src="/images/brand-showcase-lifestyle.jpg"
-                  alt="Handcrafted Solid Wood Tableware Lifestyle by Woodmen Design Corporation"
+                  alt="Handcrafted Solid Wood Tableware Lifestyle by Aranya Woodcraft Studio"
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 40vw"

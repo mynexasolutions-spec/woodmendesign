@@ -22,7 +22,7 @@ export function WishlistProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     try {
-      const saved = localStorage.getItem('woodmen_wishlist');
+      const saved = localStorage.getItem('aranya_wishlist') || localStorage.getItem('woodmen_wishlist');
       if (saved) {
         setWishlist(JSON.parse(saved));
       }
@@ -33,7 +33,7 @@ export function WishlistProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     try {
-      localStorage.setItem('woodmen_wishlist', JSON.stringify(wishlist));
+      localStorage.setItem('aranya_wishlist', JSON.stringify(wishlist));
     } catch {
       // ignore
     }

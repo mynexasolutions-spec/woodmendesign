@@ -215,7 +215,7 @@ export default function CartDrawer() {
                 <div className="relative flex-1">
                   <input
                     type="text"
-                    placeholder="Coupon (try WOODMEN10)"
+                    placeholder="Coupon (try ARANYA10)"
                     value={inputCoupon}
                     onChange={(e) => setInputCoupon(e.target.value)}
                     className="w-full pl-8 pr-3 py-2 rounded-lg bg-[#FAF6F0] border border-[#DFD1C2] text-xs sm:text-sm uppercase placeholder-stone-400 focus:outline-none focus:border-[#A67B52]"

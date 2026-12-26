@@ -1,6 +1,6 @@
 // Single source of truth for the WhatsApp ordering flow.
 // The site has no backend, so every order / inquiry / tracking request is
-// handed over to the Woodmen WhatsApp desk as a pre-filled message.
+// handed over to the Aranya Woodcraft WhatsApp desk as a pre-filled message.
 
 export const WHATSAPP_NUMBER = '918445433852';
 
@@ -31,7 +31,7 @@ export function isValidPincode(value: string): boolean {
   return /^[1-9]\d{5}$/.test(value.trim());
 }
 
-/** Builds a wa.me link to the Woodmen number (number is fixed, never user supplied). */
+/** Builds a wa.me link to the Aranya Woodcraft number (number is fixed, never user supplied). */
 export function buildWhatsAppUrl(message: string): string {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
@@ -67,7 +67,7 @@ function itemLines(lines: OrderLine[]): string[] {
 export function buyNowOnWhatsApp(product: { id: string; name: string; price: number }, quantity = 1) {
   const qty = Math.max(1, Math.min(999, Math.floor(quantity) || 1));
   const message = [
-    'Hi Woodmen, I would like to order:',
+    'Hi Aranya Woodcraft, I would like to order:',
     '',
     ...itemLines([{ id: product.id, name: product.name, price: product.price, quantity: qty }]),
     '',
@@ -84,7 +84,7 @@ export function orderCartOnWhatsApp(
   totals: { subtotal: number; discount: number; couponCode: string; shippingFee: number; total: number }
 ) {
   const message = [
-    'Hi Woodmen, I would like to order:',
+    'Hi Aranya Woodcraft, I would like to order:',
     '',
     ...itemLines(lines),
     '',

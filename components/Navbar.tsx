@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
+import BrandLogo from '@/components/BrandLogo';
 import { usePathname, useRouter } from 'next/navigation';
 import {
   Search,
@@ -137,20 +138,8 @@ export default function Navbar({ onOpenSearch, onSelectCategory }: NavbarProps) 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           {/* Left: Brand Logo */}
-          <Link href="/" className="flex items-center group min-w-0 shrink">
-            {/* Light pill behind the copper logo on the dark navbar */}
-            <div className="flex items-center rounded-xl px-2 sm:px-3 py-1 sm:py-1.5 transition-transform group-hover:scale-[1.02] bg-[#FFFDF9] ring-1 ring-[#E8DCCE] shadow-md">
-              <div className="relative h-11 sm:h-12 lg:h-14 w-[min(9.5rem,40vw)] sm:w-44 lg:w-52">
-                <Image
-                  src="/images/logo.webp"
-                  alt="Woodmen Design Corporation"
-                  fill
-                  className="object-contain object-left"
-                  priority
-                  sizes="(max-width: 640px) 160px, 208px"
-                />
-              </div>
-            </div>
+          <Link href="/" className="flex items-center group min-w-0 shrink py-0.5">
+            <BrandLogo size="md" variant="light" />
           </Link>
 
           {/* Center Navigation Links (Unified group, zero gap between Products & Collections) OR Inline Search Area */}

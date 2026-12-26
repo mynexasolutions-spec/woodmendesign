@@ -92,7 +92,7 @@ export default function WriteReviewModal({
                 Share Your Experience
               </h3>
               <p className="text-sm text-stone-600 font-light">
-                How has your Woodmen piece brought warmth to your home?
+                How has your Aranya Woodcraft piece brought warmth to your home?
               </p>
             </div>
 

@@ -57,7 +57,7 @@ export const TESTIMONIALS: Testimonial[] = [
     avatar: 'https://ui-avatars.com/api/?name=Kavita+Deshmukh&background=4a2e1b&color=e5a855&bold=true',
     rating: 5,
     product: 'Round Serving Tray',
-    quote: 'Replaced our synthetic trays with Woodmen. Guests constantly ask where we bought it!',
+    quote: 'Replaced our synthetic trays with Aranya Woodcraft. Guests constantly ask where we bought it!',
     verified: true,
   },
   {

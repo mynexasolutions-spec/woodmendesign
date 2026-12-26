@@ -326,7 +326,7 @@ export default function BundleBuilderPage() {
               >
                 <Image
                   src="/images/occasion-gifting.jpg"
-                  alt="Curated Woodmen Gift Box"
+                  alt="Curated Aranya Gift Box"
                   fill
                   sizes="300px"
                   className="object-cover"

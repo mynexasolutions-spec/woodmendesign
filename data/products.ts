@@ -925,7 +925,7 @@ const RAW_PRODUCTS: Product[] = [
     dimensions: '30 x 8 cm (L x W)',
     finish: 'Natural Wood Grain',
     shortDescription: '10-piece wooden cooking set with spoons, spatulas, slotted spoons and a matching holder.',
-    description: 'A complete set of wooden cooking tools from Woodmen Design: spoons, spatulas and slotted spoons, each with its own natural grain, plus a matching holder that keeps them organised on the counter. The wood is gentle on non-stick cookware and sturdy enough for everyday cooking.',
+    description: 'A complete set of wooden cooking tools from Aranya Woodcraft: spoons, spatulas and slotted spoons, each with its own natural grain, plus a matching holder that keeps them organised on the counter. The wood is gentle on non-stick cookware and sturdy enough for everyday cooking.',
     features: [
       '10-piece set including a matching wooden holder',
       'Natural wood, gentle on non-stick surfaces and will not scratch pans',

@@ -231,7 +231,7 @@ export default function ProductQuickViewModal({
               {/* Direct artisan inquiry */}
               <div className="text-center">
                 <a
-                  href={`https://wa.me/918445433852?text=Hi%20Woodmen,%20I%20am%20interested%20in%20${encodeURIComponent(product.name)}`}
+                  href={`https://wa.me/918445433852?text=Hi%20Aranya%20Woodcraft,%20I%20am%20interested%20in%20${encodeURIComponent(product.name)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-xs text-amber-800 hover:text-amber-950 font-semibold"
